@@ -1,7 +1,7 @@
 # LE-C UI
 
 **Limsa E-Couple UI**: a Dalamud plugin that redoes FINAL FANTASY XIV's whole UI in a look of your choosing (usual,
-cute or edgy, each in colour sets of its own or your own colours): pieces of its own where it draws them, and the game's own pieces repainted in your look everywhere else.
+cute, edgy, vintage, blossom, dreamy, bare, retro or storybook, each in colour sets of its own or your own colours): pieces of its own where it draws them, and the game's own pieces repainted in your look everywhere else.
 Your UI is saved before anything changes, and your own settings go back every time you log out. Made by Husk & Bone.
 
 ![LE-C UI's HUD in the cute look](images/hud_cute.png)
@@ -54,6 +54,10 @@ nothing to show yet; hold Ctrl as you drag one to move them all together. Switch
 on its lines (pick its squares' size; hold Shift to place one anywhere). The settings window minimizes to its title
 bar, so you can watch the HUD while you change it. On the Look page, the usual look comes in eight colour sets (Teal,
 Ocean, Rose, Amber, Violet, Emerald, Crimson, Slate) or colours of your own, with its corners and border as you like.
+Six more looks sit beside usual, cute and edgy, each with its own colour sets, font, box shape and little drawings:
+**vintage** (cream, cherry red and old gold; stars and cherries), **blossom** (soft natural colours; flowers and drifting
+petals), **dreamy** (a night sky; moons and stars), **bare** (hardly any box; hairlines), **retro** (an old desktop;
+title bars and pixel stars) and **storybook** (parchment and gilt; ribbons and gems).
 LE-C UI's writing can be in **a font of your choosing** (Look page, Writing): Dalamud's own, Clean, Light, Mono, or
 any font on your computer. Whichever it is, every letter of Polish, Czech, Turkish, Romanian, Vietnamese, Greek,
 Cyrillic and the rest shows: any the font hasn't got is filled in from Windows' own font. In the game's HUD layout
@@ -160,6 +164,32 @@ reads them back, with a search. Switch it off, or pick the channels and how long
 page (**Saved chat**); the Start page has its switch too. Switched off, nothing more is written; what's saved stays until
 you delete it there.
 
+## Looking people up (FFLogs and Tomestone.gg)
+
+Right-click a name in LE-C UI's chat, or a player in the game's own right-click menu (in the world, the party list,
+friends, your free company, linkshells, party finder): **FFLogs** and **Tomestone.gg** open that person's page in your
+browser, by their name and home world.
+
+**FFLogs' numbers in the game**: put in a key of your own from FFLogs (free) and the FFLogs entries open a window in
+the game instead. `/lecui fflogs` looks up your target, or you. It shows a set of fights (the newest, or one you pick) as
+a grid: a row for each fight and a column for each measure (rDPS, nDPS, cDPS, DPS, HPS), each cell the best and median
+percent in FFLogs' own colours; hover one for the best amount, the job and the patch. Kills, the fastest kill and the
+patch of the best kill are beside each fight, and the averages and the all-star standing under them. Kills made with
+the game's Echo, which FFLogs ranks apart, are in rows of their own marked **Echo**.
+
+To get a key: on FFLogs, sign in and open **API Clients** (LE-C UI's **Get a key on FFLogs** button opens the page),
+**Create Client**, any name, `https://localhost` as the redirect URL. Paste the client ID and secret on LE-C UI's
+**Chat box** page under **Looking people up**, **Keep this key**, then **Try it**. With the key in, and only then,
+LE-C UI asks FFLogs itself: it sends the looked-up person's name, home world and region, with your key, to FFLogs and
+nowhere else. The key is kept in a file of its own (`pluginConfigs\LECUI\fflogs-key.json`), never in LE-C UI's
+settings or in a setup you share; **Forget it** removes it. FFLogs gives a key a number of points an hour: a look-up
+costs about 25 (about 75 for a set where FFLogs ranks Echo kills apart), and answers are kept for ten minutes. Each of
+these has its switch on the same page; Tomestone.gg is always your browser.
+
+![The FFLogs window: a row for each fight, a column for each measure, the Echo kills marked](images/fflogs.png)
+
+*A made-up preview of LE-C UI's own drawing, with made-up numbers, not a screenshot from the game.*
+
 ## Your UI is saved first
 
 - **Before anything changes**, the setup saves your UI as it is: your HUD layouts, hotbars, keybinds, macros, chat
@@ -180,6 +210,8 @@ you delete it there.
   deleted, moved or written over, and that it uses no hooks and no signature scans.
 - **Make characters' UIs match** (`/lecui copy`): copy one character's UI onto others, the parts you tick. Everyone's UI
   is saved first.
+- **It talks to one website, and only if you ask it to**: FFLogs, once you've put in a key of your own (see **Looking
+  people up** below). Nothing else ever leaves your computer.
 - **One other plugin is only asked one thing**: with LE-C UI's own names and their titles on, Honorific (if you have
   it) is asked for people's custom titles. Nothing is ever sent to it or changed in it.
 - **Other plugins can ask LE-C UI two things, and are only answered**: where its party list's rows are (for mouseover
@@ -211,6 +243,7 @@ you delete it there.
 | `/lecui place` | Show, move and size every piece that's on (again to lock them) |
 | `/lecui history` | Saved chat: your saved tells, and any other channels you save |
 | `/lecui tells` | The tells window |
+| `/lecui fflogs` | Your target's FFLogs numbers (or yours) in the game, once a key of your own is in |
 | `/lecui heads` | The names and bars over heads |
 | `/lecui outline` | Outline what the names over heads go under (the game's UI, with each piece's name): again to stop |
 | `/lecui saved` | Your saved UIs: every copy, save your UI now, what LE-C UI sets while you're logged in |
@@ -218,7 +251,7 @@ you delete it there.
 | `/lecui uninstall` | Take LE-C UI out of your game's UI properly, before removing it |
 | `/lecui copy` | Make characters' UIs match |
 | `/lecui on <piece>` / `/lecui off <piece>` | Switch a piece on or off: chat, party, duty, gauge, gauge2, player, target, focus, cast, statuses, debuffs, enemies, limit, exp, heads (the names and bars over heads), or all |
-| `/lecui usual`, `/lecui cute`, `/lecui edgy` | Switch the look |
+| `/lecui usual`, `/lecui cute`, `/lecui edgy`, `/lecui vintage`, `/lecui blossom`, `/lecui dreamy`, `/lecui bare`, `/lecui retro`, `/lecui storybook` | Switch the look |
 
 ## For plugin makers
 
