@@ -91,7 +91,7 @@ they stay the game's, so clicking, dragging, cooldowns and tooltips work as alwa
 | Chat bubbles | Dark like the HUD, each in the colour of its channel as your chat box has it, with the speaker's name and the channel's icon; light ones if you like, and their size. |
 | The big words across the screen | An area's name, "Duty Commenced", "Duty Complete", "Light Party" and the rest written in your look, sharp at any size, not cutting through your pieces. |
 | Gathering, crafting, the piano | The gathering window's chances on pills and its integrity as diamonds; the crafting window's bars; the piano's keys, frame, buttons and metronome, and the keys you play lit in your colour. |
-| Numbers, the countdown, the other alliances | Your critical hits fly in your colour; the countdown as a ring that empties the whole way; the other two parties of an alliance raid as lists in your look. |
+| Numbers, the countdown, the other alliances | Your critical hits fly in your colour; the countdown as a ring that empties the whole way; the other two parties of an alliance raid as lists in your look: LE-C UI's own small lists, or drawn like your party list, with their names, bars, icons, HP numbers, order (as the game has it or by role), place and gaps up to you. Click someone in them to target them (to raise them, heal them...), hover them for your mouseover actions, right-click for the game's menu. |
 
 PvP, Cosmic Exploration and special places (Occult Crescent, Bozja, Eureka, the island, deep dungeons) are left as the
 game's own, and LE-C UI's pieces are cut around their windows.
@@ -138,6 +138,22 @@ game's (as it comes; a switch).
 ![Names and bars over heads, six ways: as it comes; initials with names and numbers; LE-C UI's own names, titles and job icons; for busy fights; names only; a friend, your free company, your alliance and someone else in colours of their own](images/above_heads.png)
 
 *A made-up preview of LE-C UI's own drawing, not a screenshot from the game.*
+
+## Peekaboo (off until you switch it on)
+
+A small list of who's targeting you right now, and who did a little while ago. Each name has a little arrow pointing to
+where they are (from you, the way your camera faces), and you can show their job, their world and how long ago they
+looked. Click a name to target them; right-click it for the same menu as names in LE-C UI's chat (target, send a tell,
+their adventurer plate, look them up...).
+
+- **A gentle chime** when someone new targets you: six to pick from (a soft bell, two notes, a music box, a wind
+  chime, a sparkle, a bubble), with their volume. Quiet in duties, fights and PvP if you like (on from the start).
+- **A line in your chat** if you like: "*name* is targeting you", and the name can be right-clicked too.
+- **Friends to watch over**: add names and see who's targeting them as well, with the chime (and chat line) for them too if you want.
+- Your own party is left out unless you say otherwise.
+
+Who looked is kept only while you're logged in, never written down or sent anywhere. Switch it on, and pick all of
+this, on LE-C UI's **Peekaboo** page; it has its own place on the screen (`/lecui place`).
 
 ## Tells window (on from the start)
 
@@ -251,7 +267,7 @@ these has its switch on the same page; Tomestone.gg is always your browser.
 | `/lecui setup` | The setup |
 | `/lecui uninstall` | Take LE-C UI out of your game's UI properly, before removing it |
 | `/lecui copy` | Make characters' UIs match |
-| `/lecui on <piece>` / `/lecui off <piece>` | Switch a piece on or off: chat, party, duty, gauge, gauge2, player, target, focus, cast, statuses, debuffs, enemies, limit, exp, heads (the names and bars over heads), or all |
+| `/lecui on <piece>` / `/lecui off <piece>` | Switch a piece on or off: chat, party, duty, gauge, gauge2, player, target, focus, cast, statuses, debuffs, enemies, limit, exp, heads (the names and bars over heads), peekaboo, or all |
 | `/lecui usual`, `/lecui cute`, `/lecui edgy`, `/lecui vintage`, `/lecui blossom`, `/lecui dreamy`, `/lecui bare`, `/lecui retro`, `/lecui storybook` | Switch the look |
 
 ## For plugin makers
