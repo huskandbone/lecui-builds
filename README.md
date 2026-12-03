@@ -50,12 +50,17 @@ Off, the game's own is back exactly where it was.
 
 Every piece is a box you can move and size, with its own background, size, shadow and border (borders can be switched off for one piece, or for all of them on the Look page). When the game's own right-click menus, yes/no questions, an adventurer plate or an examine window open over a piece, it fades out of their way and lets your mouse through. **Show and move every piece**
 (the arrows on the settings window's title bar, or `/lecui place`) shows them all, with made-up contents where there's
-nothing to show yet; hold Ctrl as you drag one to move them all together. Switch on **A grid** there to place them
+nothing to show yet; hold Ctrl as you drag one to move them all together. **The game's hotbars** get a box there too
+(hotbars 1 to 10, the pet bar and the cross hotbars): drag them with the pieces and LE-C UI keeps them where you put
+them. Your HUD layout itself isn't changed: switch it off (**The game's hotbars too** in the placing window, or the
+Hotbars page), press **Back to the HUD layout**, open the game's HUD Layout or stop LE-C UI, and they're where the
+layout has them; move one in the game's HUD Layout and LE-C UI lets it go there. Switch on **A grid** there to place them
 on its lines (pick its squares' size; hold Shift to place one anywhere). The settings window minimizes to its title
 bar, so you can watch the HUD while you change it. On the Look page, the usual look comes in eight colour sets (Teal,
 Ocean, Rose, Amber, Violet, Emerald, Crimson, Slate) or colours of your own, with its corners and border as you like.
 Six more looks sit beside usual, cute and edgy, each with its own colour sets, font, box shape and little drawings:
-**vintage** (cream, cherry red and old gold; stars and cherries), **blossom** (soft natural colours; flowers and drifting
+**vintage** (cream, cherry red and old gold; stars and cherries, and a lucky 7 or a heart in the corner opposite the
+cherries, your pick), **blossom** (soft natural colours; flowers and drifting
 petals), **dreamy** (a night sky; moons and stars), **bare** (hardly any box; hairlines), **retro** (an old desktop;
 title bars and pixel stars) and **storybook** (parchment and gilt; ribbons and gems).
 LE-C UI's writing can be in **a font of your choosing** (Look page, Writing): Dalamud's own, Clean, Light, Mono, or
@@ -154,6 +159,23 @@ their adventurer plate, look them up...).
 
 Who looked is kept only while you're logged in, never written down or sent anywhere. Switch it on, and pick all of
 this, on LE-C UI's **Peekaboo** page; it has its own place on the screen (`/lecui place`).
+
+## Gear repair (off until you switch it on)
+
+A bar for your gear's condition: the piece you have on in the worst condition, with a wrench, turning your look's
+warning colour (the wrench gently breathing) once it's at or under your line, 30% as it comes. The percent under it,
+beside it or not at all; its length and thickness yours to set.
+
+- **Point at it** for every piece and its condition, the worst first, and the crafter and level that repair each worn
+  one (red where yours is short).
+- **Click it** for the game's own Repair window, but only when your character can repair it there: that crafter at the
+  piece's level less ten, and dark matter of its grade or higher in your bags. Otherwise it says what it'd take, and
+  that a mender can do it.
+- If you like: only on the screen when your gear needs repairing; a gentle chime and a line in your chat when it first
+  does (after a fight if you're in one, and again only after it's been repaired).
+
+Switch it on, and pick all of this, on LE-C UI's **Gear repair** page (or `/lecui on repair`); it has its own place on
+the screen (`/lecui place`).
 
 ## Tells window (on from the start)
 
@@ -267,7 +289,7 @@ these has its switch on the same page; Tomestone.gg is always your browser.
 | `/lecui setup` | The setup |
 | `/lecui uninstall` | Take LE-C UI out of your game's UI properly, before removing it |
 | `/lecui copy` | Make characters' UIs match |
-| `/lecui on <piece>` / `/lecui off <piece>` | Switch a piece on or off: chat, party, duty, gauge, gauge2, player, target, focus, cast, statuses, debuffs, enemies, limit, exp, heads (the names and bars over heads), peekaboo, or all |
+| `/lecui on <piece>` / `/lecui off <piece>` | Switch a piece on or off: chat, party, duty, gauge, gauge2, player, target, focus, cast, statuses, debuffs, enemies, limit, exp, heads (the names and bars over heads), peekaboo, repair (the gear repair bar), or all |
 | `/lecui usual`, `/lecui cute`, `/lecui edgy`, `/lecui vintage`, `/lecui blossom`, `/lecui dreamy`, `/lecui bare`, `/lecui retro`, `/lecui storybook` | Switch the look |
 
 ## For plugin makers
