@@ -4,6 +4,16 @@
 cute, edgy, vintage, blossom, dreamy, bare, retro or storybook, each in colour sets of its own or your own colours): pieces of its own where it draws them, and the game's own pieces repainted in your look everywhere else.
 Your UI is saved before anything changes, and your own settings go back every time you log out. Made by Husk & Bone.
 
+> **New install link:** LE-C UI now installs from the Husk & Bone link. It's one link for every Husk & Bone
+> plugin, so if you want to see what else Husk & Bone makes, this is the one to add:
+>
+> ```
+> https://raw.githubusercontent.com/huskandbone/plugins/main/repo.json
+> ```
+>
+> **Already installed LE-C UI?** You don't need to do anything. The old link keeps working and keeps getting every
+> update. To move to the new link anyway, follow [these three steps](https://github.com/huskandbone/plugins#already-installed-one-from-its-own-link), all three in one go.
+
 ![LE-C UI's HUD in the cute look](images/hud_cute.png)
 
 ## Install
@@ -12,7 +22,7 @@ Your UI is saved before anything changes, and your own settings go back every ti
 2. Under **Custom Plugin Repositories**, paste this link, press **+**, make sure it's ticked, then **Save and Close**:
 
    ```
-   https://raw.githubusercontent.com/huskandbone/lecui-builds/main/repo.json
+   https://raw.githubusercontent.com/huskandbone/plugins/main/repo.json
    ```
 
 3. Type `/xlplugins`, search for **LE-C UI**, and press **Install**.
