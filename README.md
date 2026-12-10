@@ -1,7 +1,7 @@
 # LE-C UI
 
 **Limsa E-Couple UI**: a Dalamud plugin that redoes FINAL FANTASY XIV's whole UI in a look of your choosing (usual,
-cute, edgy, vintage, blossom, dreamy, bare, retro or storybook, each in colour sets of its own or your own colours): pieces of its own where it draws them, and the game's own pieces repainted in your look everywhere else.
+cute, edgy, vintage, blossom, dreamy, bare, retro, storybook, comic, neon or glossy, each in colour sets of its own or your own colours): pieces of its own where it draws them, and the game's own pieces repainted in your look everywhere else.
 Your UI is saved before anything changes, and your own settings go back every time you log out. Made by Husk & Bone.
 
 > **New install link:** LE-C UI now installs from the Husk & Bone link. It's one link for every Husk & Bone
@@ -68,13 +68,16 @@ layout has them; move one in the game's HUD Layout and LE-C UI lets it go there.
 on its lines (pick its squares' size; hold Shift to place one anywhere). The settings window minimizes to its title
 bar, so you can watch the HUD while you change it. On the Look page, the usual look comes in eight colour sets (Teal,
 Ocean, Rose, Amber, Violet, Emerald, Crimson, Slate) or colours of your own, with its corners and border as you like.
-Six more looks sit beside usual, cute and edgy, each with its own colour sets, font, box shape and little drawings:
+Nine more looks sit beside usual, cute and edgy, each with its own colour sets, font, box shape and little drawings:
 **vintage** (cream, cherry red and old gold; stars and cherries, and a lucky 7 or a heart in the corner opposite the
 cherries, your pick), **blossom** (soft natural colours; flowers and drifting
 petals), **dreamy** (a night sky; moons and stars), **bare** (hardly any box; hairlines), **retro** (an old desktop;
-title bars and pixel stars) and **storybook** (parchment and gilt; ribbons and gems).
+title bars and pixel stars), **storybook** (parchment and gilt; ribbons and gems), **comic** (bold ink outlines; halftone
+dots or "!!" bursts in the corners, your pick), **neon** (glowing tubes on the dark; just the glow, corner brackets, a
+small star, triangle or chevrons, or sign mounts, your pick) and **glossy** (shiny jelly; candy jelly, or frosted pearl
+that's light over the game too).
 LE-C UI's writing can be in **a font of your choosing** (Look page, Writing): Dalamud's own, Clean, Light, Mono, any of
-the fonts that come with LE-C UI (the six looks' own, whatever look you use; three cute ones, Fredoka, Mali and Sniglet;
+the fonts that come with LE-C UI (the newer looks' own, whatever look you use; three cute ones, Fredoka, Mali and Sniglet;
 M PLUS Rounded, cute and with Japanese; four edgy ones, Chakra Petch, Oxanium, Pirata One and New Rocker), or any font on
 your computer. The names over heads, the chat and the hotbars each pick from the same fonts. Whichever it is, every
 letter of Polish, Czech, Turkish, Romanian, Vietnamese, Greek, Cyrillic and the rest shows, and so do the symbols names
@@ -106,6 +109,7 @@ they stay the game's, so clicking, dragging, cooldowns and tooltips work as alwa
 | Hotbars | Every keyboard bar, the cross hotbar, the pet bar and duty actions: the slot's frame, the cooldown sweep, procs and combos (a heart in cute, slashes in edgy, a diamond in usual), the keybind on a tag, the seconds left in big numbers when it's coming back, costs as small pills, charges as dots, each bar in a box of the look, and each bar's number, hotbar 1's arrows, the locks and the cross hotbar's set ("SET 4" and the button that changes it) drawn in the look too (they still work as the game's do). The cross hotbar's slots can be spaced out a little so their frames don't touch. Pick the font LE-C UI writes on them in (any of the chat's), and make the marks on an action to use next brighter and easier to see if you like. Empty slots are filled in, so the world doesn't show through them (on the cross hotbar they're part of the bar's background; a switch), and the background's opacity is yours to set. |
 | Minimap and the bottom strip | The round map in your look's ring (the bar under it, with where you are, the coordinates, the weather and Eorzea time, can be switched off for the game's own), the main menu's buttons as your look's icons, the server info bar and gil as the design's pills. |
 | Inventory, scenario guide, notices | The bags as a pill (or their dots), the main scenario's card, the notices as a pill. |
+| Duty Finder, duty information and the map | Drawn again in your look, not just recoloured: the Duty Finder, the duty's information beside it (with a still sparkle of your look on an Adventurer in Need bonus), the duty ready window, the waiting-in-queue box and the map, in your look's box, buttons, tabs, ticks and writing. Everything still clicks as the game's does, and the map's own picture and markers stay the game's. A switch on the Menus and windows page: "Duty Finder and duty windows". |
 | Menus, tooltips and windows | Light, in your look's window colours, with its heart and sparkle (or the edgy cut corner and slashes): right-click menus, tooltips, questions, and the game's windows' frames, buttons, tabs, check boxes and fields, the map's, the Armoury Chest's, the Journal's and the Social window's frames among them. A window's little drawings go under another window in front of it, and the game's notification pop-ups (a commendation among them) are always over LE-C UI's pieces so they can be clicked. |
 | Chat bubbles | Dark like the HUD, each in the colour of its channel as your chat box has it, with the speaker's name and the channel's icon; light ones if you like, and their size. |
 | The big words across the screen | An area's name, "Duty Commenced", "Duty Complete", "Light Party" and the rest written in your look, sharp at any size, not cutting through your pieces. As a duty starts, the party's banner shows each member's portrait (their adventurer plate's) with their name: on a card each, or their face in a circle on a pill, or the pills with their jobs' icons (a choice: "The party's banner"; drawn only on your screen, from the game's own banner). The game's notices across the screen (someone joining or leaving a cross-world linkshell and the like) show as the game draws them, and are written into your chat too, once, unless the same words came into the chat already, in a channel of their own, "The game's notices", to show on whichever tabs you like (a switch: "The game's notices into the chat too"; only a line in your own chat, nothing is sent). |
